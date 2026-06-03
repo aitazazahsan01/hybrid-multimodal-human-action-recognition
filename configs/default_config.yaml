@@ -1,0 +1,27 @@
+# Default Configuration for Multimodal Hybrid HAR
+
+data:
+  video_dir: "video_data/UCF50"
+  sensor_csv: "sensor_data/train.csv"
+  num_frames: 16
+  img_size: 112
+  num_workers: 2
+
+model:
+  num_classes: 6
+  d_model: 256
+  mobilenet_freeze_until: "features.18"
+  sensor_in_channels: 3
+  sensor_out_channels: 64
+  transformer_heads: 8
+  transformer_layers: 2
+  transformer_dim_feedforward: 512
+
+training:
+  batch_size: 8
+  epochs: 15
+  learning_rate: 0.0001
+  checkpoint_dir: "HAR_Checkpoints"
+  checkpoint_name: "hybrid_har_checkpoint.pth"
+  device: "cuda" # or "cpu"
+  use_amp: true
