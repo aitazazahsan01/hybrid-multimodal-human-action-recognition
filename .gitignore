@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# PyTorch Checkpoints & Datasets
+HAR_Checkpoints/
+video_data/
+sensor_data/
+
+# IDE / Editor files
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Environment
+.venv/
+venv/
+ENV/
