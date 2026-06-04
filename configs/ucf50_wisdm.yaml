@@ -1,0 +1,28 @@
+# Dataset Alignment & Class Mapping Configuration
+# Maps UCF50 visual action categories to WISDM smartphone sensor action categories
+
+class_mapping:
+  0:
+    name: "Walking"
+    video_folder: "WalkingWithDog"
+    sensor_label: "WALKING"
+  1:
+    name: "Jumping"
+    video_folder: "JumpingJack"
+    sensor_label: "WALKING_UPSTAIRS"
+  2:
+    name: "Standing"
+    video_folder: "TaiChi"
+    sensor_label: "STANDING"
+  3:
+    name: "Sitting/Hand-Movement"
+    video_folder: "PlayingGuitar"
+    sensor_label: "SITTING"
+  4:
+    name: "Laying/Pushing"
+    video_folder: "BenchPress"
+    sensor_label: "LAYING"
+  5:
+    name: "Downward/Sliding"
+    video_folder: "Skiing"
+    sensor_label: "WALKING_DOWNSTAIRS"
